@@ -1,0 +1,25 @@
+name: Project inquiry
+description: Discuss a project, collaboration, or opportunity with Ricardo.
+title: "[Inquiry] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for getting in touch. This inquiry is public. Please share only a non-sensitive outline; do not include passwords, API keys, private documents, or personal contact details. We can arrange a private follow-up channel afterward.
+  - type: textarea
+    id: project
+    attributes:
+      label: What would you like to build or discuss?
+      description: Briefly describe your goal and the kind of help you are looking for.
+    validations:
+      required: true
+  - type: input
+    id: relevant-project
+    attributes:
+      label: Which project brought you here?
+      placeholder: Agent Builder, Cert Lab, or another project
+  - type: textarea
+    id: timing
+    attributes:
+      label: Timing or next step
+      description: Optional public information about your timeline or preferred next step.
